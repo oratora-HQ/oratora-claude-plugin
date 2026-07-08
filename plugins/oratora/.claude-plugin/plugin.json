@@ -1,7 +1,7 @@
 {
   "name": "oratora",
   "description": "Create forms, surveys, quizzes and live games in your Oratora account from Claude Code, using natural language. Returns shareable links and join codes.",
-  "version": "0.1.2",
+  "version": "0.4.0",
   "author": {
     "name": "Oratora",
     "email": "founders@oratora.live"

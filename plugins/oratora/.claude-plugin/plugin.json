@@ -7,7 +7,7 @@
     "email": "founders@oratora.live"
   },
   "homepage": "https://app.oratora.live/claude",
-  "repository": "https://github.com/oratora-HQ/claude-plugin",
+  "repository": "https://github.com/oratora-HQ/oratora-claude-plugin",
   "license": "MIT",
   "keywords": [
     "forms",

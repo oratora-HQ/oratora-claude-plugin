@@ -1,0 +1,22 @@
+{
+  "name": "oratora",
+  "description": "Create forms, surveys, quizzes and live games in your Oratora account from Claude Code, using natural language. Returns shareable links and join codes.",
+  "version": "0.1.2",
+  "author": {
+    "name": "Oratora",
+    "email": "founders@oratora.live"
+  },
+  "homepage": "https://app.oratora.live/claude",
+  "repository": "https://github.com/oratora-HQ/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "survey",
+    "quiz",
+    "poll",
+    "word-cloud",
+    "engagement",
+    "events",
+    "mcp"
+  ]
+}

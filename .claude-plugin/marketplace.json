@@ -1,0 +1,34 @@
+{
+  "name": "oratora",
+  "owner": {
+    "name": "Oratora",
+    "email": "founders@oratora.live"
+  },
+  "metadata": {
+    "description": "Create forms, quizzes and live games in your Oratora account from Claude Code.",
+    "version": "0.1.2"
+  },
+  "plugins": [
+    {
+      "name": "oratora",
+      "source": "./plugins/oratora",
+      "description": "Build forms, surveys, quizzes and live games in your Oratora account using natural language, then get shareable links and join codes back.",
+      "version": "0.1.2",
+      "author": {
+        "name": "Oratora"
+      },
+      "homepage": "https://app.oratora.live/claude",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "forms",
+        "survey",
+        "quiz",
+        "poll",
+        "engagement",
+        "events",
+        "mcp"
+      ]
+    }
+  ]
+}

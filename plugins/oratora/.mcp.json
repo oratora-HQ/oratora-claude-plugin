@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "oratora": {
+      "command": "npx",
+      "args": ["-y", "@oratora/mcp"],
+      "env": {
+        "ORATORA_API_KEY": "${ORATORA_API_KEY}",
+        "ORATORA_API_URL": "${ORATORA_API_URL:-https://app.oratora.live}"
+      }
+    }
+  }
+}

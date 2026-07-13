@@ -11,7 +11,7 @@ in your Oratora account directly from Claude Code.
 /plugin install oratora@oratora
 ```
 
-Then create a key in **Dashboard → Developer**, `export ORATORA_API_KEY=…`,
+Then create a key in **Dashboard → Settings → API keys**, `export ORATORA_API_KEY=…`,
 and run `/oratora:setup`. See [`plugins/oratora/README.md`](./plugins/oratora/README.md).
 
 ## Layout

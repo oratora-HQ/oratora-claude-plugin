@@ -16,7 +16,16 @@ You build forms in the user's Oratora account using the `oratora` MCP tools
    Developer** and run `/oratora:setup`.
 2. **Pick the fastest path:**
    - If the request matches a template, pass `templateId` to `create_form`:
-     `blank`, `survey`, `contact`, `rsvp`, `lead`, `quiz`, `poll`.
+     - **General:** `blank`, `survey`, `contact`, `rsvp`, `lead`, `quiz`, `poll`.
+     - **Hackathons:** `hack-blank`, `hack-register`, `hack-submit`, `hack-judge`.
+     - **Retros:** `retro-ssc` (start/stop/continue), `retro-msg` (mad/sad/glad),
+       `retro-4ls`, `retro-sailboat`.
+     - **HR pulse:** `pulse-engagement`, `pulse-enps`, `pulse-onboarding`,
+       `pulse-wellbeing`, `pulse-1on1`.
+
+     The use-case templates (`hack-*`, `retro-*`, `pulse-*`) **require the
+     matching plan entitlement** — call `whoami` first and, if it's off, tell the
+     user to upgrade or fall back to building equivalent `fields` inline.
    - Otherwise build `fields` inline and pass them to `create_form` in one call.
 3. **Map the request to fields** (see field kinds below). Give every `choice`
    option a short stable `id` (`a`, `b`, …) and a human `label`.

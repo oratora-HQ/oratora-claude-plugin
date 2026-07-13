@@ -2,6 +2,12 @@
 
 All notable changes to the plugin (`@oratora/mcp` + `claude-plugin/`).
 
+## 0.1.3 — 2026-07-11
+
+### Added
+- **`create-slides` skill** and `slides` activity support — build slide decks (intro
+  slides, agendas, section dividers, takeaways) from Claude Code.
+
 ## 0.1.2
 
 Full product coverage — the plugin can now create **and manage** everything a user can

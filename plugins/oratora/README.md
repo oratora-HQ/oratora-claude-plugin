@@ -1,7 +1,7 @@
 # Oratora plugin for Claude Code
 
-Create forms, surveys, quizzes and live games in your [Oratora](https://app.oratora.live)
-account — in plain language, from your terminal.
+Create forms, surveys, quizzes, live games and slide decks in your
+[Oratora](https://app.oratora.live) account — in plain language, from your terminal.
 
 ## Install
 
@@ -29,12 +29,16 @@ Just ask:
 
 - *"Build a hackathon feedback form — rating, what to improve, and email."*
 - *"Make a 5-question JavaScript quiz and open it."*
+- *"Kick off my workshop with an intro slide and an agenda."*
 - *"How many responses did my survey get?"*
 
 ## What's inside
 
 - **MCP server** (`@oratora/mcp`) — tools that talk to the Oratora API.
-- **Skills** — `create-form`, `create-quiz`, `manage-engagement` (auto-invoked).
+- **Skills** (auto-invoked) — `create-form`, `create-quiz`, `create-slides`,
+  `create-event` (a whole run-of-show), `create-series` (multi-round events),
+  `create-hackathon`, `create-retro`, `create-hr-pulse`,
+  `create-sponsor-report`, and `manage-engagement`.
 - **Command** — `/oratora:setup` to connect your account.
 
 ## Configuration

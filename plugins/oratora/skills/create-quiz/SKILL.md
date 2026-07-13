@@ -33,6 +33,7 @@ using the `oratora` MCP tools (`create_session`, `add_activity`,
 - `rating` — `{ prompt, max:3|5|10, style:"star"|"smiley" }`
 - `nps` — `{ prompt }`
 - `open_text` — `{ prompt, maxLen?, multiline? }`
+- `slides` — `{ heading, body?, bullets?, imageUrl?, layout:"title"|"bullets"|"statement"|"image" }` (presentational; no responses — see the create-slides skill)
 
 Always give options stable `id`s and set `correctOptionId` to one of them.
 

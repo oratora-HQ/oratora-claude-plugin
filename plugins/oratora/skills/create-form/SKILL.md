@@ -5,6 +5,9 @@ description: Use when the user wants to build a form, survey, feedback form, con
 
 # Create an Oratora form
 
+> Changing a form that already exists (add / edit / remove / reorder fields,
+> rename, settings, publish, close, delete)? Use [[edit-form]] instead.
+
 You build forms in the user's Oratora account using the `oratora` MCP tools
 (`create_form`, `add_form_field`, `update_form_settings`, `publish_form`,
 `get_form`, `list_forms`). Never hand-write API calls — always use the tools.

@@ -35,10 +35,11 @@ Just ask:
 ## What's inside
 
 - **MCP server** (`@oratora/mcp`) — tools that talk to the Oratora API.
-- **Skills** (auto-invoked) — `create-form`, `create-quiz`, `create-slides`,
-  `create-event` (a whole run-of-show), `create-series` (multi-round events),
-  `create-hackathon`, `create-retro`, `create-hr-pulse`,
-  `create-sponsor-report`, and `manage-engagement`.
+- **Skills** (auto-invoked) — `create-form`, `edit-form` (modify an existing
+  form's fields/settings), `create-quiz`, `create-slides`, `create-event` (a whole
+  run-of-show), `create-series` (multi-round events), `create-hackathon`,
+  `create-retro`, `create-hr-pulse`, `create-sponsor-report`, and
+  `manage-engagement`.
 - **Command** — `/oratora:setup` to connect your account.
 
 ## Configuration

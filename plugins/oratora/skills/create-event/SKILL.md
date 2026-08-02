@@ -72,6 +72,13 @@ Same vocabulary as [[create-quiz]] — build these inline in `activities[]`:
 - `rating` — `{ prompt, max:3|5|10, style:"star"|"smiley" }`
 - `nps` — `{ prompt }`
 - `open_text` — `{ prompt, maxLen?, multiline? }`
+- `cue` — `{ label, detail?, source:"deck"|"video"|"other" }` (run-of-show marker for
+  something outside Oratora — the presenter's own deck, a demo, a video. Landing on it
+  blanks the big screen; advancing past it brings Oratora back. No responses.)
+- `spin_wheel` — `{ title, source:"participants"|"entries", entries?:[{id,label}], removeAfterSpin? }`
+  (host-driven random picker; `entries` mode needs 2+ entries. Needs `activity.spin_wheel`.)
+- `social_wall` — `{ prompt, moderation:"pre"|"open", showNames? }` (host-moderated
+  message wall. Needs `activity.social_wall`.)
 
 Give every option a stable `id`; set `correctOptionId` on quizzes.
 

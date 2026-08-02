@@ -2,6 +2,28 @@
 
 All notable changes to the plugin (`@oratora/mcp` + `claude-plugin/`).
 
+## 0.5.0 — 2026-08-02
+
+Catches both MCP surfaces up with the product. The API already accepted these; the
+servers just never advertised them, so they were uncallable.
+
+### Added
+- **Activity kinds `cue`, `spin_wheel`, `social_wall`** on both the stdio server and
+  the remote (`/api/[transport]`) server — the shipped `ACTIVITY_KINDS` had grown past
+  the hardcoded enums. The remote server was also missing `slides`.
+- **Remote server: `list_series`, `create_series`, `list_sponsor_reports`,
+  `create_sponsor_report`** — it had drifted four tools behind the stdio server.
+- `create-event` skill documents the three new activity kinds and their entitlements.
+
+### Changed
+- The stdio server now reports its real version over MCP (was pinned at `0.1.0`).
+- Remote server's activity enum is derived from `@oratora/shared`'s `ACTIVITY_KINDS`
+  rather than hardcoded, so this class of drift can't recur there.
+
+### Notes
+- **Deploy the web app** alongside this release — the remote MCP server ships with it.
+- Changelog gap: `0.4.0` and `0.4.1` were published to npm without entries here.
+
 ## 0.1.3 — 2026-07-11
 
 ### Added

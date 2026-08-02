@@ -7,7 +7,7 @@ in your Oratora account directly from Claude Code.
 ## For users
 
 ```shell
-/plugin marketplace add oratora/claude-plugin
+/plugin marketplace add oratora-HQ/oratora-claude-plugin
 /plugin install oratora@oratora
 ```
 
@@ -31,8 +31,8 @@ claude --plugin-dir ./plugins/oratora       # load it for a dev session
 
 ## Publishing
 
-- **Own marketplace:** push this repo to GitHub as `oratora/claude-plugin`.
-  Users add it with `/plugin marketplace add oratora/claude-plugin`.
+- **Own marketplace:** push this repo to GitHub as `oratora-HQ/oratora-claude-plugin`.
+  Users add it with `/plugin marketplace add oratora-HQ/oratora-claude-plugin`.
 - **Community marketplace:** run `claude plugin validate`, then submit the plugin
   at https://platform.claude.com/plugins/submit (or the claude.ai directory
   submissions form for Team/Enterprise orgs). After review it installs as

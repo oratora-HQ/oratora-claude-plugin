@@ -6,7 +6,7 @@ Create forms, surveys, quizzes, live games and slide decks in your
 ## Install
 
 ```shell
-/plugin marketplace add oratora/claude-plugin
+/plugin marketplace add oratora-HQ/oratora-claude-plugin
 /plugin install oratora@oratora
 ```
 
